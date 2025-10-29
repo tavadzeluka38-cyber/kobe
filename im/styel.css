@@ -1,0 +1,66 @@
+/* მთლიანი გვერდი */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* ზემოთა ზოლი */
+header {
+  background-color: #0b5d99; /* ლურჯი ფონი */
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  color: white;
+}
+
+/* ლოგო */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 50px;    /* ლოგოს ზომა */
+  height: 50px;
+  margin-right: 10px;
+  border-radius: 50%;  /* მრგვალი ლოგო */
+  border: 2px solid white;
+}
+
+/* მენიუ */
+nav {
+  margin-left: auto;  /* მენიუ მარჯვნივ */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #ffd166;  /* მოყვითალო ეფექტი გადატარებისას */
+}
+
+/* მთავარი შიგთავსი */
+main {
+  padding: 20px;
+}
+
+h1 {
+  color: #0b5d99;
+  font-size: 28px;
+}
+
+p {
+  color: #333;
+  font-size: 18px;
+} 
